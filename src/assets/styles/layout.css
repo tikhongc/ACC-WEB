@@ -1,0 +1,122 @@
+.container {
+  height: 100%;
+  width: 100%;
+  display: flex;
+}
+
+.home-menu {
+  height: 100%;
+  width: 280px;
+  background: var(--color-bg-1);
+  position: relative;
+  transition: width 0.2s cubic-bezier(0.34, 0.69, 0.1, 1);
+  border-right: 1px solid var(--color-border);
+}
+
+.full-container {
+  height: 100%;
+  display: flex;
+  flex-flow: column;
+  min-height: 0;
+}
+
+.sider-body {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.home-menu .folder-panel {
+  display: block;
+  margin: 16px auto;
+}
+
+.home-menu .full-container .tree,
+.home-menu .full-container .footer-panel {
+  padding: 16px;
+}
+
+.home-menu .full-container .tree {
+  height: 100%;
+  min-height: 0;
+}
+
+.home-menu .arco-scrollbar {
+  height: 100%;
+}
+
+.home-menu .arco-scrollbar-container {
+  height: 100% !important;
+}
+
+.home-menu .arco-tree-node-title-block {
+  flex: 1 1 0%;
+  min-width: 0;
+}
+
+.home-menu .arco-tree-node-title-text {
+  display: block;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.home-menu .del-btn-panel {
+  display: block;
+  color: var(--color-neutral-8);
+  border-color: var(--color-neutral-3);
+}
+
+.home-menu .footer-panel {
+  border-top: 1px solid var(--color-border);
+  background-color: var(--color-bg-1);
+  padding: 16px;
+  flex-shrink: 0;
+}
+
+.right-side {
+  flex: 1;
+  height: 100%;
+  overflow: auto;
+}
+
+.content-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  width: 100%;
+  padding: 10px 16px;
+}
+
+.container-breadcrumb {
+  overflow: hidden;
+}
+
+.action-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.table-panel {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.table-panel .file-header {
+  cursor: pointer;
+}
+
+.table-panel .file-header .file-name {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
